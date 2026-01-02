@@ -1,0 +1,66 @@
+/*root -- DDT*/
+:root {
+  /* MÀU SẮC CHỦ ĐẠO (MISA Style) */
+  --primary-color: #2680eb;
+  --primary-hover: #2680eb;
+
+  /* MÀU NỀN & VIỀN */
+  --bg-body: #f4f5f8;
+  --bg-white: #ffffff;
+  --border-color: #e0e0e0;
+  --border-focus: #2ca01c;
+
+  /* MÀU CHỮ (TEXT) */
+  --text-primary: #111111;
+  --text-secondary: #666666;
+  --text-placeholder: #999999;
+
+  /* KÍCH THƯỚC CƠ BẢN */
+  --header-height: 48px;
+  --sidebar-width: 233px;
+  --sidebar-item-active: #2680eb;
+  --sidebar-bg: #000102e8;
+}
+
+*,
+body,
+html {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-size: 14px !important;
+  font-family: Inter, Helvetica, Arial, sans-serif !important;
+}
+/* */
+html,
+body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden; /* Chặn scroll của trình duyệt */
+}
+
+/* Main Content
+/*Container */
+.container {
+  height: 100vh !important;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.content {
+  /* Chiếm toàn bộ phần còn lại sau khi trừ Header */
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+  height: calc(100vh - 48px); /* Trừ đi Header 48px */
+}
+/*Main Content (Table) */
+.main-content {
+  flex: 1; /* Tự động chiếm hết chiều rộng còn lại */
+  height: 100%; /* Bắt buộc cao full */
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: #f4f5f8;
+  width: calc(100% - 220px);
+}

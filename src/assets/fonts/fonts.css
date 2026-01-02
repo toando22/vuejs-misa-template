@@ -1,0 +1,38 @@
+/* src/assets/fonts/fonts.css */
+
+/* 1. Font Thường (Regular - 400) */
+@font-face {
+  font-family: 'Inter';
+  /* Hãy chắc chắn tên file bên dưới khớp với tên file bạn vừa copy vào */
+  src: url('./Inter_18pt-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 2. Font Vừa (Medium - 500) - Rất hay dùng trong web Admin */
+@font-face {
+  font-family: 'Inter';
+  src: url('./Inter_18pt-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 3. Font Đậm (Bold - 700) */
+@font-face {
+  font-family: 'Inter';
+  src: url('./Inter_18pt-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 4. Font Nghiêng (Italic) */
+@font-face {
+  font-family: 'Inter';
+  src: url('./Inter_18pt-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
