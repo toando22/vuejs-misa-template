@@ -169,10 +169,9 @@
 
     <template #footer>
       <div class="float-right gap-8">
-        <button class="btn btn-close js-close-modal" @click="$emit('update:modelValue', false)">
-          Hủy
-        </button>
-        <button class="btn btn-primary" id="btnSave" @click="handleSave">Lưu</button>
+        <MsButton type="secondary" @click="closeForm"> Hủy </MsButton>
+
+        <MsButton type="primary" @click="handleSave"> Lưu </MsButton>
       </div>
     </template>
   </MsPopup>
@@ -182,6 +181,7 @@
 import { reactive } from 'vue'
 import MsPopup from '@/components/base/ms-popup/MsPopup.vue'
 import candidateApi from '@/api/candidateApi'
+import MsButton from '@/components/base/ms-button/MsButton.vue'
 
 const props = defineProps({
   modelValue: Boolean,

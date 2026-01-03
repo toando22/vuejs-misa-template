@@ -3,6 +3,7 @@ import { ref, onMounted, watch } from 'vue'
 import candidateApi from '@/api/candidateApi' // Import API
 import { formatDate } from '@/utils/format' // Import hàm format ngày
 import CandidateDetail from './CandidateDetail.vue'
+import MsButton from '@/components/base/ms-button/MsButton.vue'
 // 1. Khai báo các biến dữ liệu (State)
 const candidates = ref([]) // Danh sách ứng viên
 const totalRecords = ref(0) // Tổng số bản ghi

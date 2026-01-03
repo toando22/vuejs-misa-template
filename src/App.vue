@@ -1,31 +1,3 @@
-<!-- <script setup>
-    import TheSideBar from'@/layouts/TheSideBar.vue'
-    import TheHeader from './layouts/TheHeader.vue';
-</script>
-<template>
-    <div class="container display-flex flex-direction-column">
-    <TheHeader />
-
-    <div class="content flex display-flex">
-      <TheSideBar />
-    </div>
-  </div>
-</template>
-
-<style scoped>
-  .container {
-  height: 100vh !important;
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-}
-.content {
-  flex: 1;
-  display: flex;
-  overflow: hidden;
-  height: calc(100vh - 48px); 
-}
-</style> -->
 <template>
   <MainLayout />
 </template>
